@@ -1,5 +1,5 @@
 export const SITE_CONFIG = {
-  herName: "My ❤️ Pooja",
+  herName: "Pooja❤️",
   passcode: "0528", // 4-digit code to unlock the site
   passcodeHint: "Hint: Your Day of Birth & My Day of Birth",
   kineticHeadline: [
