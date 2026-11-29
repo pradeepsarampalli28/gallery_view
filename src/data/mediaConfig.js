@@ -1,0 +1,227 @@
+export const SITE_CONFIG = {
+  herName: "My ❤️ Pooja",
+  passcode: "0528", // 4-digit code to unlock the site
+  passcodeHint: "Hint: Your Day of Birth & My Day of Birth",
+  kineticHeadline: [
+    { text: "In a room full of art,", highlight: "#fde2e4" },
+    { text: "I would still", highlight: "#e2ece9" },
+    { text: "stare at", highlight: "#fff1e6" },
+    { text: "YOU.", highlight: "#fad2e1", bold: true },
+  ],
+  loveLetter: `Dear Pooja ❤️,\n\nI know I have made many mistakes and hurt you many times. That was never my intention, and I am truly sorry. I love you more than words can ever express.\n\nYou understand me through every mistake and forgive me every time. For that, I am deeply grateful to you and to God. I will always cherish the Telegram bot that brought us together.\n\nIt has been nearly 1.5 years since we met, and we still remember August 12— the day we became each other's. That day remains one of the most beautiful moments of my life.\n\nAlways yours,`,
+};
+
+// Replace `src` with "/media/photos/your-photo.jpg" when ready
+export const PHOTO_PLACEHOLDERS = [
+  {
+    id: "p1",
+    src: "/media/photos/playful-selfie.jpeg",
+    label: "Playful Selfie",
+    category: "Pyaare Lamhe",
+    rotation: "-rotate-2",
+    note: "The exact moment everything felt right.",
+    poem: "The light found you; I found my favorite view.",
+  },
+  {
+    id: "p2",
+    src: "/media/photos/little-henna-moment.jpeg",
+    label: "Little Henna Moment",
+    category: "Khaas Mulaqatein",
+    rotation: "rotate-2",
+    note: "You always steal the first sip.",
+    poem: "Coffee cools; this little moment stays warm.",
+  },
+  {
+    id: "p3",
+    src: "/media/photos/a-bright-afternoon.jpeg",
+    label: "A Bright Afternoon",
+    category: "Haseen Safar",
+    rotation: "-rotate-1",
+    note: "Windows down, a favorite song playing.",
+    poem: "Every road looks beautiful with you in the frame.",
+  },
+  {
+    id: "p4",
+    src: "/media/photos/moonlit-look.jpeg",
+    label: "Moonlit Look",
+    category: "Pyaare Lamhe",
+    rotation: "rotate-3",
+    note: "My favorite sound in the world.",
+    poem: "Your laughter leaves the whole day brighter.",
+  },
+  {
+    id: "p5",
+    src: "/media/photos/through-the-curtain.jpeg",
+    label: "Through the Curtain",
+    category: "Haseen Safar",
+    rotation: "-rotate-3",
+    note: "Could walk with you for hours.",
+    poem: "Some moments are beautiful simply because they hold you.",
+  },
+  {
+    id: "p6",
+    src: "/media/photos/a-childhood-treasure.jpeg",
+    label: "A Childhood Treasure",
+    category: "Pyaari Tasveerein",
+    rotation: "rotate-1",
+    note: "Effortlessly stunning.",
+    poem: "Some people glow without asking the sun.",
+  },
+  {
+    id: "p7",
+    src: "/media/photos/her-beautiful-smile.jpeg",
+    label: "Her Beautiful Smile",
+    category: "Khaas Mulaqatein",
+    rotation: "-rotate-2",
+    note: "Already planning the next trip.",
+    poem: "You bring a little wonder to every new place.",
+  },
+  {
+    id: "p8",
+    src: "/media/photos/main-character-energy.jpeg",
+    label: "Main Character Energy",
+    category: "Pyaari Tasveerein",
+    rotation: "rotate-2",
+    note: "Frame-worthy every single time.",
+    poem: "The world gets softer when you walk into it.",
+  },
+];
+
+// Used on the Secret Lock Screen (2 heart frames) and hero portrait
+export const FEATURED_PORTRAITS = {
+  lockLeft: { src: "/media/photos/through-the-curtain.jpeg", label: "Portrait Frame One" },
+  lockRight: { src: "/media/photos/main-character-energy.jpeg", label: "Portrait Frame Two" },
+  hero: {
+    src: "/media/photos/main-character-energy.jpeg",
+    label: "Featured Portrait",
+  },
+};
+
+export const PLAYLIST_PLACEHOLDERS = [
+  {
+    id: "t4",
+    title: "I Think They Call This Love",
+    artist: "Matthew Ifield",
+    duration: "03:30",
+    audioSrc: "",
+    videoSrc: "/media/music/i-think-they-call-this-love.mp4",
+    coverSrc: "/media/photos/main-character-energy.jpeg",
+    dedication: "Maybe this is what they mean by love—the way I always find my way back to you.",
+    accent: "#8b5cf6",
+  },
+  {
+    id: "t2",
+    title: "I Thought I Saw Your Face Today",
+    artist: "She & Him",
+    duration: "03:20",
+    audioSrc: "",
+    videoSrc: "/media/music/i-thought-i-saw-your-face-today.mp4",
+    coverSrc: "/media/photos/moonlit-look.jpeg",
+    dedication: "Somewhere between a familiar face and a favorite feeling, I found you.",
+    accent: "#d97706",
+  },
+  {
+    id: "t3",
+    title: "Perfect",
+    artist: "Ed Sheeran",
+    duration: "04:23",
+    audioSrc: "",
+    videoSrc: "/media/music/perfect.mp4",
+    coverSrc: "/media/photos/playful-selfie.jpeg",
+    dedication: "Every quiet, ordinary moment feels perfect with you in it.",
+    accent: "#ec4899",
+  },
+  {
+    id: "t1",
+    title: "Until I Found You",
+    artist: "Stephen Sanchez",
+    duration: "03:00",
+    audioSrc: "",
+    videoSrc: "/media/music/until-i-found-you.mp4",
+    coverSrc: "/media/photos/her-beautiful-smile.jpeg",
+    dedication: "I would've looked for you through every version of every lifetime.",
+    accent: "#f43f5e",
+  },
+];
+
+// Replace `videoSrc` with "/media/videos/clip1.mp4" and `posterSrc` with thumbnail path
+export const VIDEO_PLACEHOLDERS = [
+  {
+    id: "v1",
+    title: "Uska Muskurata Chehra",
+    date: "Clip 01",
+    duration: "0:24",
+    videoSrc: "/media/videos/her-video-01.mp4",
+    posterSrc: "",
+    caption: "Saari duniya ki khushi ek taraf, aur uski muskaan ek taraf.",
+    aspect: "portrait",
+  },
+  {
+    id: "v2",
+    title: "Uski chhoti-chhoti khushiyan",
+    date: "Clip 02",
+    duration: "0:42",
+    videoSrc: "/media/videos/her-video-02.mp4",
+    posterSrc: "",
+    caption: "Badi khushiyon ka intezaar kaun kare, mujhe toh bas uske chhote-chhote pal sametne hain.",
+    aspect: "portrait",
+  },
+  {
+    id: "v3",
+    title: "Uska Diwali Fit❤️",
+    date: "Clip 03",
+    duration: "0:35",
+    videoSrc: "/media/videos/her-video-03.mp4",
+    posterSrc: "",
+    caption: "Uski diwali fit, aur uski muskaan, dono hi mere liye priceless hain.",
+    aspect: "landscape",
+  },
+  {
+    id: "v4",
+    title: "Uska sundaratha❤️",
+    date: "Clip 04",
+    duration: "0:58",
+    videoSrc: "/media/videos/her-video-04.mp4",
+    posterSrc: "",
+    caption: "Mere ankonke liye, uska sundaratha mere liye anmol he>",
+    aspect: "landscape",
+  },
+  {
+    id: "v5",
+    title: "Uska Muskurata Chehra❤️",
+    date: "Clip 05",
+    duration: "0:35",
+    videoSrc: "/media/videos/her-video-05.mp4",
+    posterSrc: "",
+    caption: "Saari duniya ki khushi ek taraf, aur uski muskaan ek taraf.",
+    aspect: "portrait",
+  },
+  {
+    id: "v6",
+    title: "uski chhoti-chhoti khushiyan❤️",
+    date: "Clip 06",
+    duration: "0:48",
+    videoSrc: "/media/videos/her-video-06.mp4",
+    posterSrc: "",
+    caption: "Uski muskan bas dekta hi rehjau...❤️",
+    aspect: "portrait",
+  },
+];
+
+export const BOUQUET_NOTES = [
+  "The smile on your face makes every moment feel brighter.",
+  "The sweetness of your voice is my favorite sound.",
+  "Your kind nature makes the world feel softer.",
+  "The care you give makes me feel deeply loved.",
+  "The way you forgive my every mistake shows the beauty of your heart.",
+  "Your understanding makes me feel truly seen and valued.",
+];
+
+export const FLIPBOOK_REASONS = [
+  "The smile on your face makes the whole world feel brighter.",
+  "The sweetness in your voice feels like my favorite melody.",
+  "Your kind nature turns ordinary moments into something beautiful.",
+  "The care you show makes me feel treasured and deeply loved.",
+  "The way you forgive me, even in my mistakes, shows the softness of your heart.",
+  "Your understanding makes me feel seen, heard, and never alone.",
+];
