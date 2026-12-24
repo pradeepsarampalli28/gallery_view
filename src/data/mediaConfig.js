@@ -8,7 +8,7 @@ export const SITE_CONFIG = {
     { text: "stare at", highlight: "#fff1e6" },
     { text: "YOU.", highlight: "#fad2e1", bold: true },
   ],
-  loveLetter: `Dear Pooja ❤️,\n\nI know I have made many mistakes and hurt you many times. That was never my intention, and I am truly sorry. I love you more than words can ever express.\n\nYou understand me through every mistake and forgive me every time. For that, I am deeply grateful to you and to God. I will always cherish the Telegram bot that brought us together.\n\nIt has been nearly 1.5 years since we met, and we still remember August 12— the day we became each other's. That day remains one of the most beautiful moments of my life.\n\nAlways yours,`,
+  loveLetter: `Dear Pooja ❤️,\n\nI know I have made many mistakes and hurt you many times. That was never my intention, and I am truly sorry. I love you more than words can ever express.\n\nYou understand me through every mistake and forgive me every time. For that, I am deeply grateful to you and to God. I will always cherish Freefire that brought us together.\n\nIt has been nearly 1.5 years since we met, and we still remember August 12— the day we became each other's. That day remains one of the most beautiful moments of my life.\n\nAlways yours,`,
 };
 
 // Replace `src` with "/media/photos/your-photo.jpg" when ready
